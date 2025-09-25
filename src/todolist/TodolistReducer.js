@@ -5,5 +5,5 @@
     if(action.type === "ADD_TODO"){
         return {...state,todos:[...state.todos,action.payload]}
     }
-    return state
+    return state;
 }
